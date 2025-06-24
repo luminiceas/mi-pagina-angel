@@ -92,18 +92,19 @@ export default function Tester03() {
           zIndex: 1,
         }}
       >
-        <video
-          src="/tu-video.mp4"
-          controls
-          style={{
-            width: "100%",
-            height: "450px",
-            objectFit: "cover",
-            borderRadius: "12px",
-          }}
-        >
-          Tu navegador no soporta la reproducción de video.
-        </video>
+       <iframe
+  width="100%"
+  height="450"
+  src="https://www.youtube.com/embed/Y8j1XxxvpfI?si=kQpf-wXAMcf9PW6T"
+  title="YouTube video player"
+  frameBorder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowFullScreen
+  style={{
+    borderRadius: "12px",
+    marginBottom: "1rem"
+  }}
+></iframe>
         <h2
           style={{
             color: "#132036", // azul oscuro
